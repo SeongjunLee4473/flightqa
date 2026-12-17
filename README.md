@@ -155,6 +155,8 @@ QGIS 에서 보기: `flightqa.gpkg` 를 QGIS 창에 끌어다 놓으면 레이�
 
 ## 라이선스
 
+FlightQA 는 한국저작권위원회에 컴퓨터프로그램저작물로 등록되어 있다 (등록번호 C-2026-052804, 등록일 2026-10-21).
+
 FlightQA 소스는 MIT 라이선스다 ([LICENSE](LICENSE)). 함께 배포하는 구성 요소:
 
 - ExifTool: Perl Artistic License / GPL 이중 — 바이너리 재배포 허용.
